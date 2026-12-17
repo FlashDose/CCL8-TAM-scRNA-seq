@@ -449,9 +449,9 @@ UMAPPlot(object = sce.all, pt.size = 0.5, label = TRUE)
 sce.all$celltype <- sce.all@active.ident
 table(sce.all$celltype)
 
-## 保存全局注释对象
-## Save the annotated object
-save(sce.all, file = "step1output.Rdata")
+## 保存全局注释对象（保存至项目根目录，供后续Figure读取）
+## Save the annotated object to the project root
+save(sce.all, file = "../step1output.Rdata")
 
 ## 全局UMAP及基因特征图
 ## Global UMAP and gene expression plots
